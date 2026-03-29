@@ -1,0 +1,20 @@
+﻿
+flutter : Support for Android x86 
+targets will be removed in the 
+next stable release after 3.27. 
+See https://github.com/flutter/flut
+ter/issues/157543 for details.
+At line:1 char:1
++ flutter build apk --debug 2>&1 | 
+Tee-Object -Variable buildOutput; 
+$b ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotS 
+   pecified: (Support for And...4  
+  3 for details.:String) [], Rem   
+ oteException
+    + FullyQualifiedErrorId : Nati 
+   veCommandError
+ 
+Running Gradle task 'assembleDebug'...                             27.5s
+ΓêÜ Built build\app\outputs\flutter-apk\app-debug.apk

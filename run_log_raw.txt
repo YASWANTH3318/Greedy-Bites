@@ -1,0 +1,27 @@
+﻿Launching lib\main.dart on V2426 in debug mode...
+Running Gradle task 'assembleDebug'...                              8.2s
+ΓêÜ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           8.3s
+I/flutter (29298): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+D/FlutterGeolocator(29298): Attaching Geolocator to activity
+I/flutter (29298): supabase.supabase_flutter: INFO: ***** Supabase init completed ***** 
+I/flutter (29298): [ROUTER] redirect: path=/login, loggedIn=false, role=null, loading=false, error=null
+Syncing files to device V2426...                                   109ms
+
+Flutter run key commands.
+r Hot reload. 
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on V2426 is available at: http://127.0.0.1:52303/Y8HdhVcaeG0=/
+I/Choreographer(29298): Skipped 88 frames!  The application may be doing too much work on its main thread.
+I/flutter (29298): [ROUTER] redirect: path=/login, loggedIn=false, role=null, loading=true, error=null
+The Flutter DevTools debugger and profiler on V2426 is available at: http://127.0.0.1:9100?uri=http://127.0.0.1:52303/Y8HdhVcaeG0=/
+I/GrallocExtra(29298): gralloc_extra_query:is_SW3D 0
+I/flutter (29298): supabase.auth: INFO: Signing out user with scope: SignOutScope.local 
+D/BLASTBufferQueue(29298): [SurfaceView[com.greedybites.greedy_bites/com.greedybites.greedy_bites.MainActivity]#1](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=2790198257436770(auto) mPendingTransactions.size=0 graphicBufferId=125833951838218 transform=0
+I/flutter (29298): [ROUTER] redirect: path=/login, loggedIn=false, role=null, loading=false, error=null
+Lost connection to device.
